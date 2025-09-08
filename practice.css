@@ -1,0 +1,14 @@
+.container{
+    border: 2px solid black;
+    height: 200px;
+    background-color: aqua;
+}
+.circle{
+    border: 2px solid black;
+    border-radius: 50%;;
+    height: 100px;
+    width: 100px;   
+    align-content: center;
+    text-align: center;
+    background-color: burlywood;
+}
